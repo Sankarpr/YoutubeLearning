@@ -1,0 +1,7 @@
+"url","title","price","category_hierarchy","brand","color","size","comment","match_type"
+"https://www.udemy.com/course/spring-boot-using-intellij-build-a-real-world-project/?couponCode=LETSLEARNNOW","Java Spring Boot: Professional eCommerce Project Masterclass","49.99","Development>man>T-shirts","Udemy","Blue","Large","Matching the attributes values","exact_match"
+"https://www.udemy.com/course/python-for-beginners/?couponCode=NEWCOURSE2025","Python for Beginners: Learn Coding from Scratch","39.99","Programming","Udemy","Red","Medium","Matching the attributes values","exact_match"
+"https://www.udemy.com/course/nodejs-api-building/?couponCode=NODEJS2025","Node.js API Building Masterclass","29.99","Development","NodeBrand","Green","Small","Matching the attributes values","exact_match"
+"https://www.udemy.com/course/react-complete-guide/?couponCode=REACT2025","React - The Complete Guide","44.99","Web","ReactCorp","Yellow","Medium","Matching the attributes values","exact_match"
+"https://www.udemy.com/course/web-development-masterclass/?couponCode=WEBMASTER2025","Web Development Masterclass","69.99","Development","WebCorp","White","Medium","Matching the attributes values","exact_match"
+"https://www.udemy.com/course/data-science-bootcamp/?couponCode=DSCBOOTCAMP2025","Data Science Bootcamp","79.99","Data Science","DataCorp","Blue","Large","Matching the attributes values","exact_match"

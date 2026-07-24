@@ -1,0 +1,21 @@
+url,title,price,category_hierarchy,brand,color,size
+https://www.udemy.com/course/spring-boot-using-intellij-build-a-real-world-project/?couponCode=LETSLEARNNOW,Java Spring Boot: Professional eCommerce Project Masterclass,49.99,Development>man>T-shirts,Udemy,Blue,Large
+https://www.udemy.com/course/python-for-beginners/?couponCode=NEWCOURSE2025,Python for Beginners: Learn Coding from Scratch,39.99,Programming,Udemy,Red,Medium
+https://www.udemy.com/course/nodejs-api-building/?couponCode=NODEJS2025,Node.js API Building Masterclass,29.99,Development,NodeBrand,Green,Small
+https://www.udemy.com/course/react-complete-guide/?couponCode=REACT2025,React - The Complete Guide,44.99,Web,ReactCorp,Yellow,Medium
+https://www.udemy.com/course/advanced-java-programming/?couponCode=JAVAADVANCED2025,Advanced Java Programming,59.99,Development,Udemy,Black,Large
+https://www.udemy.com/course/web-development-masterclass/?couponCode=WEBMASTER2025,Web Development Masterclass,69.99,Development,WebCorp,White,Medium
+https://www.udemy.com/course/data-science-bootcamp/?couponCode=DSCBOOTCAMP2025,Data Science Bootcamp,79.99,Data Science,DataCorp,Blue,Large
+https://www.udemy.com/course/css-masterclass/?couponCode=CSS2025,CSS Masterclass,34.99,Web Design,StyleCorp,Purple,Small
+https://www.udemy.com/course/python-advanced/?couponCode=PYADV2025,Advanced Python Programming,64.99,Programming,Udemy,Orange,Medium
+https://www.udemy.com/course/javascript-complete/?couponCode=JS2025,JavaScript Complete Guide,54.99,Development,CodeCorp,Blue,Large
+https://www.udemy.com/course/docker-kubernetes-for-beginners/?couponCode=DOCKER2025,Docker & Kubernetes for Beginners,74.99,DevOps,DockerCorp,Gray,Large
+https://www.udemy.com/course/aws-certified-solutions-architect/?couponCode=AWS2025,AWS Certified Solutions Architect,89.99,Cloud,AWS,White,Medium
+https://www.udemy.com/course/ux-ui-design-fundamentals/?couponCode=UXUI2025,UX/UI Design Fundamentals,39.99,Design,DesignCorp,Teal,Small
+https://www.udemy.com/course/cybersecurity-basics/?couponCode=CYBER2025,Cybersecurity Basics,59.99,Security,SecureCorp,Black,Medium
+https://www.udemy.com/course/sql-database-masterclass/?couponCode=SQL2025,SQL Database Masterclass,45.99,Data Science,DataCorp,Brown,Large
+https://www.udemy.com/course/react-native-mobile-apps/?couponCode=RN2025,React Native Mobile Apps,69.99,MobileDev,ReactCorp,Red,Medium
+https://www.udemy.com/course/flutter-development/?couponCode=FLUTTER2025,Flutter Development Bootcamp,79.99,MobileDev,FlutterInc,Blue,Large
+https://www.udemy.com/course/go-programming-complete/?couponCode=GOPRO2025,Go Programming Complete,49.99,Development,GoLang,Green,Medium
+https://www.udemy.com/course/rust-programming/?couponCode=RUST2025,Rust Programming for Beginners,59.99,Development,RustCorp,Orange,Small
+https://www.udemy.com/course/digital-marketing-2025/?couponCode=DM2025,Digital Marketing 2025,54.99,Marketing,MarketCorp,Red,Medium

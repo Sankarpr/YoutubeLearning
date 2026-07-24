@@ -1,0 +1,21 @@
+url,title,price,category_hierarchy,brand,color,size
+https://www.udemy.com/course/spring-boot-using-intellij-build-a-real-world-project/?couponCode=LETSLEARNNOW,Java Spring Boot: Professional eCommerce Project Masterclass,49.99,Development;man;T-shirts,Udemy,Blue,Large
+https://www.udemy.com/course/python-for-beginners/?couponCode=NEWCOURSE2025,Python for Beginners: Learn Coding from Scratch,39.99,Programming,Udemy,Red,Medium
+https://www.udemy.com/course/nodejs-api-building/?couponCode=NODEJS2025,Node.js API Building Masterclass,29.99,Development,NodeBrand,Green,Small
+https://www.udemy.com/course/react-complete-guide/?couponCode=REACT2025,React - The Complete Guide,44.99,Web,ReactCorp,Yellow,Medium
+https://www.udemy.com/course/advanced-java-programming/?couponCode=JAVAADVANCED2025,Advanced Java Programming,59.99,Development,Udemy-brand,Black,Large
+https://www.udemy.com/course/web-development-masterclass/?couponCode=WEBMASTER2025,Web Development Masterclass,69.99,Development,WebCorp,White,Medium
+https://www.udemy.com/course/data-science-bootcamp/?couponCode=DSCBOOTCAMP2025,Data Science Bootcamp,79.99,Data Science,DataCorp,Blue,Large
+https://www.udemy.com/course/css-essentials/,CSS Essentials – Master the basics,free,Web Design,Udemy,,N/A
+https://www.udemy.com/course/java-advanced/java?ref=123,Advanced Java Concepts,79.99,development,Udemy,Black,Extra Large
+https://www.udemy.com/course/learn-python-programming/?couponCode=PYTHON2025,Learn Python Programming,49.99,Prog.,PythonCorp,,Mid
+https://www.udemy.com/course/complete-web-development/?couponCode=WEBDEV2025,Complete Web Development,59.99,development,WebMaster,Red,L
+https://www.udemy.com/course/aws-certified-solutions-architect/?couponCode=AWS2025,Introduction to Machine Learning,69.99,Data Science,MLCorp,Green,Medium
+https://www.udemy.com/course/ai-for-beginners/?couponCode=AIBEGINNER2025,AI for Beginners,79.99,AI,AIHub,,
+https://www.udemy.com/course/cloud-computing/?couponCode=CLOUD2025,Cloud Computing Essentials,89.99,Cloud,CloudCorp,Blue,Med
+https://www.udemy.com/course/ethical-hacking/?couponCode=ETHICALHACK2025,Ethical Hacking 101,99.99,Security,SecurityCorp,Black,LG
+https://www.udemy.com/course/graphic-design-basics/?couponCode=GRAPHICDESIGN2025,Graphic Design Basics,39.99,Design,DesignCorp,,Medium
+https://www.udemy.com/course/digital-marketing-strategies/?couponCode=DIGIMARKETING2025,Digital Marketing Strategies,49.99,Marketing,MarketingCorp,Rd,Large
+https://www.udemy.com/course/project-management-principles/?couponCode=PMPRINCIPLES2025,Project Management Principles,59.99,Managment,PMCorp,Blue,M
+https://www.udemy.com/course/financial-analysis/?couponCode=FINANCE2025,Financial Analysis Techniques,69.99,Finance,FinanceCorp,Green,L
+https://www.udemy.com/course/entrepreneurship-101/?couponCode=ENTREPRENEUR2025,Entrepreneurship 101,79.99,Biz,EntrepreneurHub,,Medium
